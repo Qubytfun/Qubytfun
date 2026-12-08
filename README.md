@@ -16,15 +16,15 @@
 - 🔒 **Liquidity locked forever**: the LP position sits in a non-upgradeable contract with no withdraw function
 - 📈 **Tradeable from block one**: extension-free Ekubo pools, routed by Ekubo, AVNU and Fibrous
 - 💸 **Creator-chosen fees (1–5%)**: split between the creator, holder rewards and buyback & burn
-- 🛡️ **Anti-snipe**: max 3.33% of supply per wallet for the first 3 minutes
+- 🛡️ **Anti-snipe**: max 3.33% of supply per wallet for the first 10 minutes
 - 🎓 **Graduation**: at ~17.25× the launch price, half of every fee bucket flows back into locked liquidity
 
 ### 🛠️ Built with
 
-`Cairo 2.21` · `Starknet Foundry` (192 tests, incl. mainnet-fork tests against Ekubo) · `Ekubo Core & Positions` · `Next.js`
+`Cairo 2.22` · `Starknet Foundry` (192 tests, incl. mainnet-fork tests against Ekubo) · `Ekubo Core & Positions` · `Next.js`
 
 ### 📍 Status
 
-Contracts are built and tested. Mainnet deploy is waiting on Starknet's declare allowlist.
+Live on Starknet mainnet since December 6, 2026. The contracts are public at [qubyt-contracts](https://github.com/Qubytfun/qubyt-contracts).
 
 <sub>Building on Starknet 🟣 · #StarknetBuilders</sub>
