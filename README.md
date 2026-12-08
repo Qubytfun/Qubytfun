@@ -5,7 +5,7 @@
 <h3 align="center">Qubyt: where Starknet builders launch great things</h3>
 
 <p align="center">
-  <a href="https://qubyt.fun">qubyt.fun</a> · <a href="https://x.com/qubytfun">X @qubytfun</a>
+  <a href="https://qubyt.fun">qubyt.fun</a> · <a href="https://x.com/qubytfun">X @qubytfun</a> · <a href="https://t.me/qubytfun">Telegram</a>
 </p>
 
 ---
