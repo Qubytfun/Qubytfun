@@ -27,4 +27,6 @@
 
 Live on Starknet mainnet since December 6, 2026. The contracts are public at [qubyt-contracts](https://github.com/Qubytfun/qubyt-contracts).
 
+Listed on [DefiLlama](https://defillama.com/protocol/qubyt) · [CoinGecko](https://www.coingecko.com/en/coins/qubyt) · [DEX Screener](https://dexscreener.com/starknet/0x044e0672fd5e50de73696693d3d9eebf3a06490d8b0012b6f0203c0d5325eccc) · [Starknet Ecosystem](https://www.starknet-ecosystem.com/en/projects/8afe16f3-d16c-49d8-a0eb-6aa0a81b42bd)
+
 <sub>Building on Starknet 🟣 · #StarknetBuilders</sub>
